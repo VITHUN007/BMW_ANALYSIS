@@ -56,7 +56,6 @@ if df_filtered.empty:
     st.warning("No data matches the selected filters. Please adjust the sidebar options.")
     st.stop()
 
-st.markdown("---")
 
 st.header("1. Bar Chart: Car Count by Fuel Type")
 st.markdown("Shows the total number of vehicles for each fuel type.")
