@@ -111,3 +111,5 @@ st.plotly_chart(pie_fig, use_container_width=True)
 
 st.markdown("---")
 
+# Network URL: http://192.168.32.221:8501
+
